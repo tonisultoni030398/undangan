@@ -1,0 +1,254 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow-x:hidden;
+  font-family:sans-serif;
+  background:  #F5E6C8;
+}
+.judul{
+  position:absolute;
+  top:80px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:100;
+  font-size:40px;
+  font-weight:bold;
+  color: lightseagreen;
+  display:flex;
+}
+
+.kiri{
+  animation:bukaKiri 8s forwards;
+}
+
+.kanan{
+  animation:bukaKanan 8s forwards;
+}
+
+@keyframes bukaKiri{
+  to{
+    transform:translateX(-200px);
+    opacity:0;
+  }
+}
+
+@keyframes bukaKanan{
+  to{
+    transform:translateX(200px);
+    opacity:0;
+  }
+}
+.hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+  background:#f8f3ee;
+}
+
+.door{
+  position:absolute;
+  top:0;
+  width:50%;
+  height:100%;
+  z-index:10;
+  transition:1.5s ease;
+}
+
+.door img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.left-door{
+  left:0;
+  width:50%;
+  height:100vh;
+  transition:1s ease;
+  
+}
+
+.right-door{
+  right:0;
+  width:50%;
+  height:100vh;
+  transition:1s ease;
+}
+
+.welcome{
+  background-image: url(background.png);
+   background-size: cover;
+   background-position: center;
+  background-repeat: no-repeat;
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  z-index:1;
+}
+
+.welcome h1{
+  animation:glow 3s infinite;
+  font-family: 'Great Vibes', cursive;
+  font-size:3rem;
+  margin:10px 0;
+}
+.welcome h3{
+  font-family: Georgia, serif;
+  margin-bottom: 90px;
+}
+.welcome p{
+  margin-top: 100px;
+}
+
+
+.acara{
+
+}
+
+  
+.resepsi{
+  height: 100vh;
+  background-image: url(acara.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.card-acara h2{
+  font-size:32px;
+  text-align: center;
+  padding-bottom:20px;
+  font-family: 'Georgia', serif;
+  color:#8B4513;
+}
+
+.card-acara{
+  text-align: justify;
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.card-acara h3{
+  margin: 30px;
+  text-align: start;
+}
+
+.card-acara p{
+  line-height: 2;
+  color:#555;
+}
+.gallery {
+  display: block;
+  flex-direction: column;
+  gap: 30px;
+  padding: 60px 20px;
+}
+
+.photo {
+  margin-top: 30px;
+  height: 350px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.countdown {
+  display: flex;
+  justify-content: center;
+  background: #F5E6C8;
+  padding-top: 20px;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.box {
+  width: 90px;
+  padding: 15px;
+  text-align: center;
+  background: lightyellow;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+}
+
+.box span {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.box p {
+  margin-top: 8px;
+}
+
+
+#flowers{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:999;
+}
+
+.flower{
+  position:absolute;
+  top:-50px;
+  font-size:24px;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+  0%{
+    transform:
+    translateY(0)
+    rotate(0deg);
+  }
+
+  100%{
+    transform:
+    translateY(110vh)
+    rotate(360deg);
+  }
+
+}
+@keyframes glow {
+  
+  0% {
+    text-shadow: 0 0 5px gold;
+  }
+  
+  50% {
+    text-shadow:
+      0 0 15px gold,
+      0 0 30px gold;
+  }
+  
+  100% {
+    text-shadow: 0 0 5px gold;
+  }
+  
+}
